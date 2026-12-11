@@ -1,5 +1,7 @@
 # formprocessor
 
+*简体中文 · [English](README.en.md)*
+
 一个用于**处理表单提交数据**的命令行小工具：读取 CSV / JSON / Excel 中的原始表单数据，自动完成**清洗、校验、去重、导出**，并生成一份处理摘要。零第三方依赖（Excel 为可选）。
 
 适合把后台导出的杂乱表单数据（大小写混用、空格、手机号格式不统一、重复提交、缺字段、非法邮箱……）快速整理成干净、可信的数据。
@@ -155,7 +157,8 @@ form-data-processor/
 ├── examples/                   # 示例数据与配置
 ├── pyproject.toml              # 打包与依赖配置
 ├── LICENSE
-└── README.md
+├── README.md                   # 中文说明
+└── README.en.md                # English README
 ```
 
 ## 测试
