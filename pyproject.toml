@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formprocessor"
+version = "1.0.0"
+description = "Clean, validate, deduplicate and export form submission data from the command line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "laoban" }]
+keywords = ["forms", "data-cleaning", "validation", "csv", "json", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+formprocessor = "formprocessor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/laoban/form-data-processor"
+Issues = "https://github.com/laoban/form-data-processor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

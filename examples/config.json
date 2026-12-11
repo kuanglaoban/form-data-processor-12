@@ -1,0 +1,45 @@
+{
+  "fields": [
+    {
+      "name": "email",
+      "type": "email",
+      "required": true,
+      "dedupe_key": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "max_length": 100
+    },
+    {
+      "name": "phone",
+      "type": "phone",
+      "required": false
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "required": false,
+      "min_value": 0,
+      "max_value": 150
+    },
+    {
+      "name": "plan",
+      "type": "enum",
+      "required": true,
+      "choices": ["basic", "pro", "enterprise"]
+    },
+    {
+      "name": "newsletter",
+      "type": "boolean",
+      "required": false
+    },
+    {
+      "name": "signed_up_on",
+      "type": "date",
+      "required": false,
+      "date_format": "%Y-%m-%d"
+    }
+  ]
+}

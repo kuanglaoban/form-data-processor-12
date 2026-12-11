@@ -1,0 +1,6 @@
+email,name,phone,age,plan,newsletter,signed_up_on
+" jane@example.com ","  Jane Doe  ","123-456-7890",34,pro,yes,2024-03-01
+"JANE@EXAMPLE.COM","Jane Doe","1234567890",34,Pro,YES,2024-03-01
+bob@example.com,Bob,,150,basic,no,2024-03-02
+not-an-email,Alice,555,999,free,maybe,not-a-date
+carol@example.com,Carol,13800138000,28,enterprise,,2024-03-03
