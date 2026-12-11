@@ -19,7 +19,7 @@
 要求 Python 3.9+。克隆后即可使用（核心功能无第三方依赖）：
 
 ```bash
-git clone https://github.com/laoban/form-data-processor.git
+git clone https://github.com/kuanglaoban/form-data-processor.git
 cd form-data-processor
 pip install -e .          # 安装 `formprocessor` 命令（开发模式）
 ```
